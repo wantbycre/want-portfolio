@@ -1,0 +1,8 @@
+# Next.js on Netlify — OpenNext adapter is applied automatically.
+# Do NOT set a static publish directory (dist/build/out) from the old site.
+
+[build]
+  command = "npm run build"
+
+[build.environment]
+  NODE_VERSION = "22"
