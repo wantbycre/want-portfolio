@@ -1,8 +1,11 @@
-# Next.js on Netlify — OpenNext adapter is applied automatically.
-# Do NOT set a static publish directory (dist/build/out) from the old site.
+# Old site A reused: auto Next.js adapter may not run.
+# Pin Essential Next.js plugin so / is served after build.
 
 [build]
   command = "npm run build"
 
 [build.environment]
   NODE_VERSION = "22"
+
+[[plugins]]
+  package = "@netlify/plugin-nextjs"
