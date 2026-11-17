@@ -1,0 +1,39 @@
+---
+description: 사이드 프로젝트 개요·스택·레이아웃·구현 스펙 (source of truth)
+alwaysApply: true
+---
+
+# 사이드 프로젝트 개요
+
+- 프론트엔드 포트폴리오 제작
+- 제작 이유 - "AI 시대의 시장에서 인기없는 프론트엔드 개발자의 몸부림" => "12 Years of Frontend Engineering. Rebuilding My Edge in the AI Era."
+- 사용자는 12년차 웹 프론트엔드 개발자(React, TypeScript), 고졸(방통대 재직, 졸업까지 3년 남았다.), 별볼품 없는 이력서
+- 뭐라도 이력서에 한줄 추가하자 라는 의도의 사이드 프로젝트 제작
+
+# 기술 스택
+
+- Next.js, TypeScript, tailwind, javascript, html, css
+
+# 아이디어
+
+- AI 시대의 프론트엔드 엔지니어 포트폴리오
+- HR 담당자는 빠르게 읽고, 개발자는 깊게 살펴보고, AI에 관심 있는 사람은 직접 질문할 수 있습니다.
+- https://brittanychiang.com/ 이 사이트가 가장 좋습니다.
+- 부가기능 없이 나에 대한 소개와 간단한 자기소개, 나의 스킬, 나의 포트폴리오
+
+# 상세 구현
+
+- 전반적으로 따뜻하지만 조금 어두운 톤
+- web 기준 1184px 가운데 정렬, 좌측 고정(본인 이름, 메뉴), 우측 스크롤(나의 소개, 스킬, 포트폴리오)
+- mobile 기준 100% 좌측의 영역 100% 첫번째(본인이름, 메뉴), 우측 영역 100% 나열
+- 일단 영역만 잡고 아이디를 천천히 입힌다.
+
+## 상세 2차
+
+- 좌측 상단: 타이틀 "원상연", 서브타이틀 "Frontend Engineer", 2차 서브 텍스트 "I build accessible, pixel-perfect experiences for the web."
+- 좌측 상단: 타이틀 아래 -> 메뉴 1 : About, 메뉴2: personal history, 메뉴3: Projects
+- 좌측 하단: git 링크
+
+- 우측 상단: 간단 자기소개 현재는 미정 약 10~15줄 임시로 아무텍스트
+- 우측 중단: 경력사항 "타이틀, 작업내역, 스킬 배지" 임시로 아무거나 4개
+- 우측 하단: 프로젝트 썸네일과 설명
