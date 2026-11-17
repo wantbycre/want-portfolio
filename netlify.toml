@@ -1,8 +1,9 @@
-# Old site A reused: auto Next.js adapter may not run.
-# Pin Essential Next.js plugin so / is served after build.
+# publishOrigin: ui 가 레포 루트로 잡혀 404/플러그인 실패 유발.
+# Next.js 런타임은 publish 가 base 와 같으면 안 됨 → .next 로 고정.
 
 [build]
   command = "npm run build"
+  publish = ".next"
 
 [build.environment]
   NODE_VERSION = "22"
