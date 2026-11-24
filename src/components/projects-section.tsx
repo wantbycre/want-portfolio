@@ -14,7 +14,7 @@ const projects: ProjectItem[] = [
     thumb: "OMS",
     title: "금거래소 플랫폼 운영 및 유지보수",
     summary:
-      "한국 금거래소 백오피스 리뉴얼·운영 유지보수 (리드 3명). React 18 레거시를 Next.js 15 App Router로 전환해 로딩 약 15% 단축, Public/dynamic slug 분리와 TS 전면 전환으로 타입 안정성을 확보했습니다. Kendo UI → Shadcn+Tailwind(도메인 3개·422파일), Redux → Zustand 이관, 주문·물류 플로우 점진 리팩토링, 실시간 시세 차트(Lightweight Charts)를 구현했습니다.",
+      "현재 한국 금거래소 백오피스 리뉴얼·운영 유지보수. React 18 레거시를 Next.js 15 App Router로 전환해 로딩 약 15% 단축, Public/dynamic slug 분리와 TS 전면 전환으로 타입 안정성을 확보했습니다. Kendo UI → Shadcn+Tailwind(도메인 3개·422파일), Redux → Zustand 이관, 주문·물류 플로우 점진 리팩토링, 실시간 시세 차트(Lightweight Charts)를 구현했습니다.",
     skills: [
       "Next.js",
       "React",
@@ -22,7 +22,9 @@ const projects: ProjectItem[] = [
       "REST API",
       "React Query",
       "Tailwind",
+      "Shadcn",
       "Zustand",
+      "Claude",
       "Cursor",
     ],
   },
@@ -31,7 +33,7 @@ const projects: ProjectItem[] = [
     thumb: "STT",
     title: "셀바스 TTS 실시간 음성인식 시스템 리뉴얼",
     summary:
-      "경찰청 / 김앤장 조서·상담 음성인식 시스템 (2024.12 — 2025.07, 리드 2명). 실시간 STT 변환·문서 출력/저장 UI, MediaDevices 기반 음성 입력 아키텍처, 어절 단위 Lossless 통신과 refetch 복구로 데이터 유실을 보완했습니다. 레거시 CSS를 Tailwind 디자인 시스템으로 재정비했습니다.",
+      "경찰청 / 김앤장 조서·상담 음성인식 시스템 (2024.12 — 2025.07). 실시간 STT 변환·문서 출력/저장 UI, MediaDevices 기반 음성 입력 아키텍처, 어절 단위 Lossless 통신과 refetch 복구로 데이터 유실을 보완했습니다. 레거시 CSS를 Tailwind 디자인 시스템으로 재정비했습니다.",
     skills: [
       "JavaScript",
       "jQuery",
@@ -46,7 +48,7 @@ const projects: ProjectItem[] = [
     thumb: "SaaS",
     title: "세무법인 피플 — B2B 업무관리 / 고객 대시보드",
     summary:
-      "세무법인 직원·거래처·급여·매입/매출·대리기장 통합 플랫폼 (2024.06 — 2024.12, 리드 2명). 관리자 대시보드, 국세청 연동 매입/매출 시각화, 고객 셀프서비스 대시보드, 대리기장 도장 프로세스 화면·상태 구조를 설계·구현했습니다.",
+      "세무법인 직원·거래처·급여·매입/매출·대리기장 통합 플랫폼 (2024.06 — 2024.12). 관리자 대시보드, 국세청 연동 매입/매출 시각화, 고객 셀프서비스 대시보드, 대리기장 도장 프로세스 화면·상태 구조를 설계·구현했습니다.",
     skills: ["Next.js", "TypeScript", "REST API", "Tailwind", "Jotai"],
   },
   {
@@ -54,7 +56,7 @@ const projects: ProjectItem[] = [
     thumb: "OCR",
     title: "현대중공업 OCR 추출 / 문서 분석 도구",
     summary:
-      "PDF OCR 결과를 보정·분석·편집하는 화면 도구 (2023.02 — 2024.05, 리드 2명). Next.js + Canvas 기반 업로드·분석·편집 UI, Crop/Rotation/Transform Hooks, OCR·PDF AI API 비동기 연동 플로우를 구축했습니다.",
+      "PDF OCR 결과를 보정·분석·편집하는 화면 도구 (2023.02 — 2024.05). Next.js + Canvas 기반 업로드·분석·편집 UI, Crop/Rotation/Transform Hooks, OCR·PDF AI API 비동기 연동 플로우를 구축했습니다.",
     skills: [
       "Next.js",
       "TypeScript",
